@@ -14,7 +14,7 @@
     "digital"
   ],
   "created": "2025-11-19T11:15:06Z",
-  "updated": "2026-03-24T02:12:00Z",
+  "updated": "2026-12-31T05:35:18Z",
   "source": {
     "type": "git",
     "url": "https://github.com/vyges-ip/32bit-risc-core",
@@ -130,7 +130,8 @@
     "issue_width": 1,
     "instruction_set": "Custom 32-bit fixed-width (14 opcodes)",
     "data_width": 32,
-    "register_file": "32x32-bit, dual-read single-write"
+    "register_file": "32x32-bit, dual-read single-write",
+    "source": "README.md (Performance), docs/32bitrisc_design_specification.md; design targets, not measured"
   },
   "asic": {
     "flavor": "digital",
@@ -271,5 +272,6 @@
     "schema": {
       "version": "1.0.0"
     }
-  }
+  },
+  "top_module": "stanford_risc_core"
 }
